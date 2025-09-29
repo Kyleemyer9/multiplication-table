@@ -41,12 +41,12 @@ let timesTable = (to) => {
     if (Number.isInteger(to)) {
     //rows iterator
     for (let i = 1; i <= to; i++) {
-        let row = ""
+        let rowContents = ""
         //columns iterator
-        for (let j = 1; j <= to; j++) {
-            row += `${i * j}\t`
+        for (let col = 1; col <= to; col++) {
+            rowContents += `${i * col}\t`
         }
-        console.log(row)
+        console.log(rowContents)
     }
     } else {
         console.log(`Sorry, ${to} isn't a number!`)
