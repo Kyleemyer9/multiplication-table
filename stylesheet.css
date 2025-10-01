@@ -35,14 +35,18 @@ section.container {
     table, th, td {
         border: 1px solid black;
         border-collapse: collapse;
-    }
 
-    table {
-        border: 1px solid black;
+        tr:first-of-type {
+            background-color: lightblue;
+        }
 
         td {
             padding: 2px;
             text-align: center;
+
+            &:first-of-type {
+                background-color: lightblue;
+            }
         }
     }
 }
