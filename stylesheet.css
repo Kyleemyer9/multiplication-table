@@ -26,28 +26,33 @@ section.container {
         }
     }
 }
+    #output {
+        overflow: scroll;
+        max-width: 90vw;
+        max-height: 60vh;
 
-#output {
-    overflow: scroll;
-    max-width: 90vw;
-    max-height: 60vh;
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
 
-    table, th, td {
-        border: 1px solid black;
-        border-collapse: collapse;
-
-        tr:first-of-type {
-            background-color: lightblue;
-        }
-
-        td {
-            padding: 2px;
-            text-align: center;
-
-            &:first-of-type {
+            tr:first-of-type,
+            tr:last-of-type {
                 background-color: lightblue;
+            }
+
+            .highlight {
+                background-color: darkred;
+            }
+
+            td {
+                padding: 2px;
+                text-align: center;
+
+                &:first-of-type,
+                &:last-of-type {
+                    background-color: lightblue;
+                }
             }
         }
     }
-}
 }
