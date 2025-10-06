@@ -11,29 +11,38 @@ section.container {
     gap: 10px;
 
     .generate-box {
-    display: flex;
-    gap: 10px;
-
-    .inputs {
         display: flex;
-        flex-direction: column;
-        gap: 5px;
+        gap: 10px;
 
-        label {
+        .inputs {
             display: flex;
-            gap: 10px;
-            justify-content: space-between;
+            flex-direction: column;
+            gap: 5px;
+
+            label {
+                display: flex;
+                gap: 10px;
+                justify-content: space-between;
+            }
+        }
+
+        /*button {*/
+        /*#generate {*/
+        /*.myBtn {*/
+
+        button#generate.myBtn { /* has greatest specificity */
+            background-color: pink;
         }
     }
-}
+
     #output {
         overflow: scroll;
         max-width: 90vw;
         max-height: 60vh;
 
-        table, th, td {
+        table, th, tr, td {
             border: 1px solid black;
-            border-collapse: collapse;
+            border-collapse: collapse; /* Optional: to avoid double borders */
 
             tr:first-of-type,
             tr:last-of-type {
@@ -42,6 +51,7 @@ section.container {
 
             .highlight {
                 background-color: darkred;
+                color: white;
             }
 
             td {
@@ -53,6 +63,10 @@ section.container {
                     background-color: lightblue;
                 }
             }
+        }
+
+        tr:hover {
+            background-color: yellow;
         }
     }
 }
