@@ -28,7 +28,7 @@ function createWithHtmlTable(rows, cols, highlight) {
                 string += "<tr class='highlight'>\n"
             } else {
 
-                string += "<tr>\n" // start building an HTML row
+                string += "<tr>\n"
             }
 
 
