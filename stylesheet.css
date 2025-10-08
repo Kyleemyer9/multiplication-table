@@ -26,47 +26,30 @@ section.container {
             }
         }
 
-        /*button {*/
-        /*#generate {*/
-        /*.myBtn {*/
-
-        button#generate.myBtn { /* has greatest specificity */
+        button#generate.myBtn {
             background-color: pink;
         }
     }
 
     #output {
-        overflow: scroll;
+        display: flex;
+        flex-direction: column;
+        overflow: auto;
         max-width: 90vw;
         max-height: 60vh;
+        border: 1px solid black;
+    }
 
-        table, th, tr, td {
-            border: 1px solid black;
-            border-collapse: collapse; /* Optional: to avoid double borders */
+    .row {
+    display: flex;
+    }
 
-            tr:first-of-type,
-            tr:last-of-type {
-                background-color: lightblue;
-            }
-
-            .highlight {
-                background-color: darkred;
-                color: white;
-            }
-
-            td {
-                padding: 2px;
-                text-align: center;
-
-                &:first-of-type,
-                &:last-of-type {
-                    background-color: lightblue;
-                }
-            }
-        }
-
-        tr:hover {
-            background-color: yellow;
-        }
+    .cell {
+        border: 1px solid black;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 }
