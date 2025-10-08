@@ -1,0 +1,9 @@
+# Multiplication Table in Flexbox Assignment
+
+### What I learned:
+
+Body text
+
+### What I found difficult:
+
+What I struggled with most was knowing how to write the code in general. I am not very familiar with writing code, and I find it difficult for me to write it on my own without examples. Since I needed some help on how to get started, I looked at some resources online. I can understand what the code is doing for the most part, I just struggle to write code on my own as of right now.
