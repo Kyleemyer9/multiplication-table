@@ -12,6 +12,8 @@ function createWithFlexbox() {
     const cols = getColumnsDesired();
     const output = document.getElementById("output");
 
+    output.innerHTML = "";
+
     if (!rows || !cols) {
         output.textContent = "Provide some inputs!";
         return;
