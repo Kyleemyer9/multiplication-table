@@ -1,58 +1,33 @@
 function getRowsDesired() {
-    return Number(document.getElementById("rows").value)
+    return Number(document.getElementById("rows").value);
 }
 
 function getColumnsDesired() {
-    return Number(document.getElementById("cols").value)
+    return Number(document.getElementById("cols").value);
 }
 
-function getHighlightValue() {
-    let highlightValue = document.getElementById("highlight").value
 
-    if (highlightValue !== '') {
-        return Number(highlightValue)
+function createWithFlexbox() {
+    const rows = getRowsDesired();
+    const cols = getColumnsDesired();
+    const output = document.getElementById("output");
+
+    if (!rows || !cols) {
+        output.textContent = "Provide some inputs!";
+        return;
     }
-}
 
+    for (let r = 1; r <= rows; r++) {
+        const rowDiv = document.createElement("div");
+        rowDiv.classList.add("row");
 
-function createWithHtmlTable(rows, cols, highlight) {
-    let string
-    if (rows && cols) {
-        string = "<table>\n"
-
-
-        for (let row = 1; row <= rows; row++) {
-
-            if (highlight && highlight === row) {
-
-                string += "<tr class='highlight'>\n"
-            } else {
-
-                string += "<tr>\n"
-            }
-
-
-            for (let col = 1; col <= cols; col++) {
-
-                if (highlight && highlight === col) {
-                    string += "<td class='highlight'>\n"
-                } else {
-                    string += "<td>"
-                }
-
-
-                string += row * col
-                string += "</td>\n"
-            }
-            string += "</tr>\n"
+        for (let c = 1; c <= cols; c++) {
+            const cellDiv = document.createElement("div");
+            cellDiv.classList.add("cell");
+            cellDiv.textContent = r * c;
+            rowDiv.appendChild(cellDiv);
         }
 
-        string += "</table>\n"
-    } else {
-        string = 'Provide some inputs'
+        output.appendChild(rowDiv);
     }
-
-    document.querySelector("section.container > section#output").innerHTML = string
-    // document.getElementById("output").innerHTML = string;
-
 }
