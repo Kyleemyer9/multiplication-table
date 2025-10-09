@@ -2,7 +2,7 @@
 
 ### What I learned:
 
-Body text
+I learned more about how to build a multiplication table using div elements and how to use flexbox while working in javascript. I learned how to define rows and cells as flex containers. It's interesting that a multiplication table can be rendered in several different ways.
 
 ### What I found difficult:
 
